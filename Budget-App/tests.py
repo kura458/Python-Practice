@@ -96,8 +96,8 @@ class TestBudgetApp(unittest.TestCase):
         self.assertIn("Percentage spent by category", chart)
         self.assertIn("100|", chart)
         self.assertIn("  0|", chart)
-        self.assertIn("Food", chart)
-        self.assertIn("Clothing", chart)
+        self.assertIn("F  ", chart)
+        self.assertIn("C  ", chart)
 
     def test_chart_has_no_trailing_newline(self):
         chart = create_spend_chart([self.food])
